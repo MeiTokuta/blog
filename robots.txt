@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://meitokuta.github.io/blog/sitemap.xml
